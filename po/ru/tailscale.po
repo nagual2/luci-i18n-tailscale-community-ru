@@ -1,0 +1,388 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-tailscale-community\n"
+"Report-Msgid-Bugs-To: https://github.com/nagual2/luci-i18n-tailscale-community-ru/issues\n"
+"PO-Revision-Date: 2026-06-07 12:00+0300\n"
+"Last-Translator: OpenWrt Community\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Enable Tailscale Service"
+msgstr "Включить сервис Tailscale"
+
+msgid "Enable or disable the Tailscale service. When disabled, the service will be stopped and the process will be killed."
+msgstr "Включить или выключить сервис Tailscale. При выключении процесс будет остановлен."
+
+msgid "Firewall Mode"
+msgstr "Режим firewall"
+
+msgid "Select the firewall backend for Tailscale to use. Requires service restart to take effect."
+msgstr "Бэкенд firewall для Tailscale. Требуется перезапуск сервиса."
+
+msgid "Accept Routes"
+msgstr "Принимать маршруты"
+
+msgid "Allow accepting routes announced by other nodes."
+msgstr "Разрешить приём маршрутов, объявленных другими узлами."
+
+msgid "Advertise Exit Node"
+msgstr "Объявлять Exit Node"
+
+msgid "Declare this device as an Exit Node."
+msgstr "Объявить это устройство Exit Node."
+
+msgid "Allow LAN Access"
+msgstr "Доступ к LAN"
+
+msgid "When using the exit node, access to the local LAN is allowed."
+msgstr "При использовании exit node разрешён доступ к локальной LAN."
+
+msgid "Enable Web Interface"
+msgstr "Веб-интерфейс Tailscale"
+
+msgid "Expose a web interface on port 5252 for managing this node over Tailscale."
+msgstr "Открыть веб-интерфейс на порту 5252 для управления узлом через Tailscale."
+
+msgid "Disable SNAT"
+msgstr "Отключить SNAT"
+
+msgid "Disable Source NAT (SNAT) for traffic to advertised routes. Most users should leave this unchecked."
+msgstr "Отключить SNAT для трафика к объявленным маршрутам. Обычно оставляют выключенным."
+
+msgid "Shields Up"
+msgstr "Shields Up"
+
+msgid "When enabled, blocks all inbound connections from the Tailscale network."
+msgstr "Блокирует все входящие подключения из сети Tailscale."
+
+msgid "Enable Tailscale SSH"
+msgstr "Tailscale SSH"
+
+msgid "Allow connecting to this device through the SSH function of Tailscale."
+msgstr "Разрешить подключение к устройству через SSH Tailscale."
+
+msgid "DNS Mode"
+msgstr "Режим DNS"
+
+msgid "Controls how Tailscale DNS is handled."
+msgstr "Управление DNS Tailscale."
+
+msgid "Disabled: system DNS only."
+msgstr "Отключено: только системный DNS."
+
+msgid "MagicDNS: Tailscale overrides resolv.conf."
+msgstr "MagicDNS: Tailscale переопределяет resolv.conf."
+
+msgid "OpenWrt Forward: MagicDNS via dnsmasq forwarding.(Only support ts.net)"
+msgstr "OpenWrt Forward: MagicDNS через dnsmasq (только ts.net)."
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "OpenWrt Forward"
+msgstr "OpenWrt Forward"
+
+msgid "Enable Peer Relay"
+msgstr "Peer Relay"
+
+msgid "Enable this device as a Peer Relay server. Requires a public IP and an UDP port open on the router."
+msgstr "Использовать устройство как Peer Relay. Нужен публичный IP и открытый UDP-порт."
+
+msgid "Daemon MTU"
+msgstr "MTU демона"
+
+msgid "Set a custom MTU for the Tailscale daemon. Leave blank to use the default value."
+msgstr "Пользовательский MTU для tailscaled. Пусто — значение по умолчанию."
+
+msgid "(Experimental) Reduce Memory Usage"
+msgstr "(Эксперимент) Снизить использование RAM"
+
+msgid "Enabling this option can reduce memory usage, but it may sacrifice some performance (set GOGC=10)."
+msgstr "Снижает потребление памяти, но может ухудшить производительность (GOGC=10)."
+
+msgid "N/A"
+msgstr "н/д"
+
+msgid "Now"
+msgstr "Сейчас"
+
+msgid "Invalid Date"
+msgstr "Неверная дата"
+
+msgid "Just now"
+msgstr "Только что"
+
+msgid "ago"
+msgstr "назад"
+
+msgid "Error reading cached DERP region map: %s"
+msgstr "Ошибка чтения кэша карты DERP: %s"
+
+msgid "Unknown error"
+msgstr "Неизвестная ошибка"
+
+msgid "Error caching DERP region map: %s"
+msgstr "Ошибка кэширования карты DERP: %s"
+
+msgid "Error fetching DERP region map: %s"
+msgstr "Ошибка загрузки карты DERP: %s"
+
+msgid "Collecting data ..."
+msgstr "Сбор данных…"
+
+msgid "Tailscale Health Check: %s"
+msgstr "Проверка состояния Tailscale: %s"
+
+msgid "Service Status"
+msgstr "Состояние сервиса"
+
+msgid "TAILSCALE NOT FOUND"
+msgstr "TAILSCALE НЕ НАЙДЕН"
+
+msgid "LOGGED OUT"
+msgstr "НЕ АВТОРИЗОВАН"
+
+msgid "Please use the login button in the settings below to authenticate."
+msgstr "Используйте кнопку входа в настройках ниже для авторизации."
+
+msgid "NOT RUNNING"
+msgstr "НЕ ЗАПУЩЕН"
+
+msgid "RUNNING"
+msgstr "РАБОТАЕТ"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "TUN Mode"
+msgstr "Режим TUN"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Tailscale IPv4"
+msgstr "Tailscale IPv4"
+
+msgid "Tailscale IPv6"
+msgstr "Tailscale IPv6"
+
+msgid "Tailnet Name"
+msgstr "Имя tailnet"
+
+msgid "Tailscale status error"
+msgstr "Ошибка статуса Tailscale"
+
+msgid "No peer devices found."
+msgstr "Узлы не найдены."
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Hostname"
+msgstr "Имя хоста"
+
+msgid "Tailscale IP"
+msgstr "IP Tailscale"
+
+msgid "OS"
+msgstr "ОС"
+
+msgid "Connection Info"
+msgstr "Подключение"
+
+msgid "RX"
+msgstr "Приём"
+
+msgid "TX"
+msgstr "Передача"
+
+msgid "Last Seen"
+msgstr "Последний раз"
+
+msgid "Exit Node"
+msgstr "Exit Node"
+
+msgid "Online"
+msgstr "В сети"
+
+msgid "Offline"
+msgstr "Не в сети"
+
+msgid "Tailscale"
+msgstr "Tailscale"
+
+msgid "Tailscale is a mesh VPN solution that makes it easy to connect your devices securely. This configuration page allows you to manage Tailscale settings on your OpenWrt device."
+msgstr "Tailscale — mesh VPN для безопасного соединения устройств. Эта страница управляет настройками Tailscale на OpenWrt."
+
+msgid "General Settings"
+msgstr "Общие настройки"
+
+msgid "Peer Relay Port"
+msgstr "Порт Peer Relay"
+
+msgid "UDP port for the Peer Relay service. Open this port on your router firewall/NAT."
+msgstr "UDP-порт Peer Relay. Откройте его в firewall/NAT роутера."
+
+msgid "Select an exit node from the list. If enabled, Allow LAN Access is enabled implicitly."
+msgstr "Выберите exit node из списка. При выборе доступ к LAN включается автоматически."
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Advertise Routes"
+msgstr "Объявлять маршруты"
+
+msgid "Advertise subnet routes behind this device. Select from the detected subnets below or enter custom routes (comma-separated)."
+msgstr "Объявлять подсети за этим устройством. Выберите из списка или введите вручную (через запятую)."
+
+msgid "Auto Configure Firewall"
+msgstr "Автонастройка firewall"
+
+msgid "Essential configuration for Subnet Routing (Site-to-Site) and Exit Node features."
+msgstr "Базовая настройка для Subnet Routing (Site-to-Site) и Exit Node."
+
+msgid "It automatically creates the tailscale interface, sets up firewall zones for LAN <-> Tailscale forwarding,"
+msgstr "Создаёт интерфейс tailscale, зоны firewall для LAN ↔ Tailscale,"
+
+msgid "and enables Masquerading and MSS Clamping (MTU fix) to ensure stable connections."
+msgstr "включает masquerading и MSS clamping (MTU fix) для стабильных соединений."
+
+msgid "Firewall configuration applied."
+msgstr "Настройка firewall применена."
+
+msgid "Failed to configure firewall: %s"
+msgstr "Не удалось настроить firewall: %s"
+
+msgid "How to enable Site-to-Site?"
+msgstr "Как включить Site-to-Site?"
+
+msgid "1. Select \"Accept Routes\" (to access remote devices)."
+msgstr "1. Включите «Принимать маршруты» (доступ к удалённым устройствам)."
+
+msgid "2. In \"Advertise Routes\", select your local subnet (to allow remote devices to access this LAN)."
+msgstr "2. В «Объявлять маршруты» укажите локальную подсеть (доступ к этой LAN извне)."
+
+msgid "3. Click \"Auto Configure Firewall\" (to allow traffic forwarding)."
+msgstr "3. Нажмите «Автонастройка firewall» (разрешить форвардинг)."
+
+msgid "[Important] Log in to the Tailscale admin console and manually enable \"Subnet Routes\" for this device."
+msgstr "[Важно] В админ-консоли Tailscale вручную включите «Subnet Routes» для этого устройства."
+
+msgid "Account Settings"
+msgstr "Учётная запись"
+
+msgid "Login"
+msgstr "Войти"
+
+msgid "Click to get a login URL for this device."
+msgstr "Получить URL для входа на этом устройстве."
+
+msgid "If the timeout is displayed, you can refresh the page and click Login again."
+msgstr "При таймауте обновите страницу и нажмите «Войти» снова."
+
+msgid "Custom Login Server"
+msgstr "Свой сервер входа"
+
+msgid "Leave blank for default Tailscale control plane."
+msgstr "Пусто — стандартный control plane Tailscale."
+
+msgid "Custom Login Server Auth Key"
+msgstr "Auth Key для своего сервера"
+
+msgid "Optional: Specify an authentication key for the custom control server. Leave blank if not required."
+msgstr "Необязательно: ключ авторизации для своего control server."
+
+msgid "If you are using custom login server but not providing an Auth Key, will redirect to the login page without pre-filling the key."
+msgstr "Без Auth Key откроется страница входа без предзаполненного ключа."
+
+msgid "Logout"
+msgstr "Выйти"
+
+msgid "Click to Log out account on this device."
+msgstr "Выйти из учётной записи на этом устройстве."
+
+msgid "Disconnect from Tailscale and expire current node key."
+msgstr "Отключиться от Tailscale и аннулировать ключ узла."
+
+msgid "Could not open a new tab. Please check if your browser or an extension blocked the pop-up."
+msgstr "Не удалось открыть вкладку. Проверьте блокировку всплывающих окон."
+
+msgid "Tailscale Login"
+msgstr "Вход в Tailscale"
+
+msgid "Requesting Tailscale login URL... Please wait."
+msgstr "Запрос URL входа Tailscale… Подождите."
+
+msgid "This can take up to 30 seconds."
+msgstr "Это может занять до 30 секунд."
+
+msgid "Requesting Login URL..."
+msgstr "Запрос URL входа…"
+
+msgid "Please wait."
+msgstr "Подождите."
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Failed to get login URL. You may close this tab."
+msgstr "Не удалось получить URL входа. Закройте вкладку."
+
+msgid "Failed to get login URL: Invalid response from server."
+msgstr "Не удалось получить URL входа: неверный ответ сервера."
+
+msgid "Failed to get login URL: %s"
+msgstr "Не удалось получить URL входа: %s"
+
+msgid "Are you sure you want to log out?"
+msgstr "Выйти из Tailscale?"
+
+msgid "This will disconnect this device from your Tailnet and require you to re-authenticate."
+msgstr "Устройство отключится от tailnet; потребуется повторная авторизация."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Logging out..."
+msgstr "Выход…"
+
+msgid "Successfully logged out."
+msgstr "Выход выполнен."
+
+msgid "Logout failed: %s"
+msgstr "Ошибка выхода: %s"
+
+msgid "Confirm Logout"
+msgstr "Подтверждение выхода"
+
+msgid "Devices List"
+msgstr "Список устройств"
+
+msgid "Daemon Settings"
+msgstr "Настройки демона"
+
+msgid "Optional: Specify a custom control server URL (e.g., a Headscale instance, %s)."
+msgstr "Необязательно: URL control server (например Headscale, %s)."
+
+msgid "minute"
+msgstr "минуту"
+
+msgid "minutes"
+msgstr "минут"
+
+msgid "hour"
+msgstr "час"
+
+msgid "hours"
+msgstr "часов"
+
+msgid "day"
+msgstr "день"
+
+msgid "days"
+msgstr "дней"
+

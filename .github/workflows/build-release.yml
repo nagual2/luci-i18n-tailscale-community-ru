@@ -1,0 +1,60 @@
+name: Build release packages
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -qq wget zstd rsync git build-essential python3
+
+      - name: Resolve version
+        id: ver
+        run: |
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=1.0.0" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Generate po
+        run: python3 scripts/generate-po.py
+
+      - name: Build IPK (opkg / OpenWrt 23.x)
+        run: |
+          chmod +x scripts/*.sh
+          make -f Makefile.build ipk PROJECT_VERSION="${{ steps.ver.outputs.version }}"
+
+      - name: Build APK (apk / OpenWrt 25.12+)
+        env:
+          PROJECT_VERSION: ${{ steps.ver.outputs.version }}
+        run: |
+          ./scripts/build-apk-mkpkg.sh
+          ls -la dist/
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: luci-i18n-tailscale-community-ru-packages
+          path: dist/*
+          retention-days: 90
+
+      - name: Attach packages to GitHub Release
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          overwrite_files: true
